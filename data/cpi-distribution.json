@@ -342,7 +342,8 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "bands": {
     "fell": [
@@ -688,7 +689,8 @@
       17.85,
       18.43,
       16.18,
-      10.98
+      10.98,
+      16.69
     ],
     "b0_2": [
       11.74,
@@ -1033,7 +1035,8 @@
       17.96,
       16.61,
       8.37,
-      1.53
+      1.53,
+      7.02
     ],
     "b2_3": [
       39.75,
@@ -1378,7 +1381,8 @@
       7.02,
       24.14,
       18.21,
-      22.42
+      22.42,
+      25.56
     ],
     "b3_5": [
       24.63,
@@ -1723,7 +1727,8 @@
       37.4,
       25.27,
       24.78,
-      26.17
+      26.17,
+      28.98
     ],
     "b5_10": [
       2.71,
@@ -2068,7 +2073,8 @@
       17.13,
       2.44,
       24.57,
-      30.38
+      30.38,
+      17.02
     ],
     "b10": [
       1.32,
@@ -2413,7 +2419,8 @@
       2.64,
       13.11,
       7.89,
-      8.52
+      8.52,
+      4.74
     ]
   },
   "above3": [
@@ -2759,7 +2766,8 @@
     57.17,
     40.82,
     57.24,
-    65.07
+    65.07,
+    50.73
   ],
   "source": {
     "components": {
@@ -2778,12 +2786,12 @@
       "from": 1997
     },
     "firstMonth": "1998-02",
-    "publishedLast": "2026-10",
+    "publishedLast": "2026-11",
     "oerShares": {
-      "South": 0.34865900383141757,
-      "Northeast": 0.19923371647509577,
       "West": 0.2681992337164751,
-      "Midwest": 0.18390804597701146
+      "Northeast": 0.19923371647509577,
+      "Midwest": 0.18390804597701146,
+      "South": 0.34865900383141757
     }
   },
   "method": {
@@ -2796,19 +2804,19 @@
       "b10"
     ],
     "unadjustedComponents": [
-      "Tenants' and household insurance",
-      "Personal care services",
-      "South:Owners' equivalent rent of residences",
-      "Northeast: Owners' equivalent rent of residences",
+      "Motor vehicle fees",
       "West: Owners' equivalent rent of residences",
+      "Tenants' and household insurance",
+      "Northeast: Owners' equivalent rent of residences",
       "Midwest: Owners' equivalent rent of residences",
-      "Motor vehicle fees"
+      "South:Owners' equivalent rent of residences",
+      "Personal care services"
     ]
   },
   "validation": {
     "componentsMatched": 45,
-    "componentMeanDev": 0.1,
-    "componentMaxDev": 1.25,
+    "componentMeanDev": 0.13,
+    "componentMaxDev": 3.86,
     "medianMeanDev": 0.22,
     "medianMaxDev": 1.32,
     "trimMeanDev": 0.33,
